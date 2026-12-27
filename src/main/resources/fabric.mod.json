@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "alankazma",
+  "version": "1.0.0",
+  "name": "Alan Kazma",
+  "environment": "client",
+  "entrypoints": { "client": ["com.alankazma.AlanKazma"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
